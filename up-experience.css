@@ -1,0 +1,34 @@
+.explore-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:1px;background:#21342d}
+.explore-grid button{border:0;padding:0;position:relative;display:block;cursor:pointer;min-width:0;aspect-ratio:1;background:#dde5db}
+.explore-grid img{display:block;width:100%;height:100%;object-fit:fill}
+.explore-grid span{position:absolute;bottom:0;left:0;background:#20342e;color:#fff;padding:1px 3px;font:700 clamp(.46rem,1.8vw,.75rem)/1.35 system-ui}
+.explore-grid button[aria-pressed=true]{box-shadow:inset 0 0 0 3px #ffe68e}
+.explore-grid button[aria-pressed=true] span{background:#ffe68e;color:#20342e}
+.explore-grid button:focus-visible,.art-zoom:focus-visible{outline:3px solid #126bb6;outline-offset:2px;z-index:1}
+.art-zoom{display:block;width:fit-content;max-width:100%;cursor:zoom-in}
+.art-zoom img,.finish-grid img{display:block;width:100%;height:auto}
+.panel-stage{scroll-margin-top:2rem}
+.panel-stage>figure{max-width:44rem}
+.stage-links{display:flex;flex-wrap:wrap;gap:.5rem 1.8rem;padding-inline-start:1.6rem}
+.finish-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem;margin-block:1rem}
+.paint-table{border-collapse:collapse;width:100%;max-width:44rem}
+.paint-table th,.paint-table td{text-align:left;padding:.4rem;border-bottom:1px solid #777}
+.stitch-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}
+.stitch-controls button{min-height:44px}
+@media(max-width:440px){.explore-grid span{display:none}.explore-grid button[aria-pressed=true] span{display:block}}
+@media print{body:has(#certificate:not([hidden])) header,body:has(#certificate:not([hidden])) footer,body:has(#certificate:not([hidden])) main>section:not(:has(#certificate)),body:has(#certificate:not([hidden])) form,body:has(#certificate:not([hidden])) #certificate button{display:none}}
+#art-viewer{width:min(90vw,62rem);max-height:90vh;border:1px solid #21342d;border-radius:.5rem;padding:1rem}
+#art-viewer::backdrop{background:rgba(0,0,0,.65)}
+#art-viewer h2{margin-top:0}
+.art-viewport{max-height:64vh;overflow:auto;background:#f8f7ee;margin-top:.5rem}
+.art-viewport img{display:block;width:100%;height:auto;max-width:none}
+.art-viewport[data-zoom=detail] img{width:175%}
+.art-viewport[data-zoom=close] img{width:250%}
+
+#stage-3>figure,#stage-5>figure,#stage-6>figure{max-width:min(100%,52rem)}
+.stitch-detail{margin-block:2rem 1rem}
+.stitch-detail-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.5rem,3vw,1.5rem);max-width:34rem}
+.stitch-detail-pair figure{margin:0;min-width:0}
+.stitch-detail-pair .art-zoom{width:100%}
+.stitch-guides{margin-block:1.5rem}
+.stitch-guides summary{cursor:pointer;font-weight:700;padding-block:.55rem}

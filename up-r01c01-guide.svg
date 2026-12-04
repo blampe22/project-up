@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8in" height="8in" viewBox="0 0 203.2 203.2">
+<title>Project UP R01C01 northwest compass — PM artwork review</title>
+<path id="region-01" data-paint="2" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M0.0000,0.0000 L203.2000,0.0000 L203.2000,203.2000 L203.2000,203.2000 L0.0000,203.2000 Z M12.0000,12.0000 L203.2000,12.0000 L203.2000,177.2000 L177.2000,203.2000 L12.0000,203.2000 Z"><title>Frame Green exterior</title></path>
+<path id="region-02" data-paint="1" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M12.0000,12.0000 L203.2000,12.0000 L203.2000,177.2000 L177.2000,203.2000 L12.0000,203.2000 Z M16.0000,16.0000 L203.2000,16.0000 L203.2000,171.2000 L171.2000,203.2000 L16.0000,203.2000 Z"><title>Frame inner line</title></path>
+<path id="region-03" data-paint="3" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M16.0000,16.0000 L203.2000,16.0000 L203.2000,171.2000 L171.2000,203.2000 L16.0000,203.2000 Z M23,108 a85,85 0 1,0 170,0 a85,85 0 1,0 -170,0 Z M16.0000,16.0000 L66.0000,16.0000 L16.0000,66.0000 Z M203.2000,16.0000 L203.2000,54.0000 L164.0000,16.0000 Z"><title>Red compass field</title></path>
+<path id="region-04" data-paint="4" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M16.0000,16.0000 L66.0000,16.0000 L16.0000,66.0000 Z"><title>Northwest red facet</title></path>
+<path id="region-05" data-paint="4" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M203.2000,16.0000 L203.2000,54.0000 L164.0000,16.0000 Z"><title>Northeast red facet</title></path>
+<path id="region-06" data-paint="5" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M23,108 a85,85 0 1,0 170,0 a85,85 0 1,0 -170,0 Z M29,108 a79,79 0 1,0 158,0 a79,79 0 1,0 -158,0 Z"><title>Outer gold ring</title></path>
+<path id="region-07" data-paint="6" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M29,108 a79,79 0 1,0 158,0 a79,79 0 1,0 -158,0 Z M35,108 a73,73 0 1,0 146,0 a73,73 0 1,0 -146,0 Z"><title>Inner gold ring</title></path>
+<path id="region-08" data-paint="7" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M35,108 a73,73 0 1,0 146,0 a73,73 0 1,0 -146,0 Z M108.0000,41.0000 L114.1229,93.2179 L140.5269,75.4731 L122.7821,101.8771 L175.0000,108.0000 L122.7821,114.1229 L140.5269,140.5269 L114.1229,122.7821 L108.0000,175.0000 L101.8771,122.7821 L75.4731,140.5269 L93.2179,114.1229 L41.0000,108.0000 L93.2179,101.8771 L75.4731,75.4731 L101.8771,93.2179 Z"><title>Deep Sky Blue dial field</title></path>
+<path id="region-09" data-paint="8" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L101.8771,93.2179 L108.0000,41.0000 Z"><title>Rose point 1, facet 1</title></path>
+<path id="region-10" data-paint="6" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L108.0000,41.0000 L114.1229,93.2179 Z"><title>Rose point 1, facet 2</title></path>
+<path id="region-11" data-paint="9" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L114.1229,93.2179 L140.5269,75.4731 Z"><title>Rose point 2, facet 1</title></path>
+<path id="region-12" data-paint="8" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L140.5269,75.4731 L122.7821,101.8771 Z"><title>Rose point 2, facet 2</title></path>
+<path id="region-13" data-paint="8" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L122.7821,101.8771 L175.0000,108.0000 Z"><title>Rose point 3, facet 1</title></path>
+<path id="region-14" data-paint="6" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L175.0000,108.0000 L122.7821,114.1229 Z"><title>Rose point 3, facet 2</title></path>
+<path id="region-15" data-paint="9" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L122.7821,114.1229 L140.5269,140.5269 Z"><title>Rose point 4, facet 1</title></path>
+<path id="region-16" data-paint="8" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L140.5269,140.5269 L114.1229,122.7821 Z"><title>Rose point 4, facet 2</title></path>
+<path id="region-17" data-paint="8" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L114.1229,122.7821 L108.0000,175.0000 Z"><title>Rose point 5, facet 1</title></path>
+<path id="region-18" data-paint="6" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L108.0000,175.0000 L101.8771,122.7821 Z"><title>Rose point 5, facet 2</title></path>
+<path id="region-19" data-paint="9" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L101.8771,122.7821 L75.4731,140.5269 Z"><title>Rose point 6, facet 1</title></path>
+<path id="region-20" data-paint="8" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L75.4731,140.5269 L93.2179,114.1229 Z"><title>Rose point 6, facet 2</title></path>
+<path id="region-21" data-paint="8" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L93.2179,114.1229 L41.0000,108.0000 Z"><title>Rose point 7, facet 1</title></path>
+<path id="region-22" data-paint="6" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L41.0000,108.0000 L93.2179,101.8771 Z"><title>Rose point 7, facet 2</title></path>
+<path id="region-23" data-paint="9" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L93.2179,101.8771 L75.4731,75.4731 Z"><title>Rose point 8, facet 1</title></path>
+<path id="region-24" data-paint="8" fill="#ffffff" fill-rule="evenodd" stroke="#293439" stroke-width=".26" d="M108.0000,108.0000 L75.4731,75.4731 L101.8771,93.2179 Z"><title>Rose point 8, facet 2</title></path>
+<text x="38.0" y="6.0" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">2</text>
+<text x="38.0" y="14.0" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">1</text>
+<text x="43.0" y="46.0" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">3</text>
+<text x="29.0" y="29.0" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">4</text>
+<text x="191.0" y="29.0" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">4</text>
+<text x="50.0" y="50.0" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">5</text>
+<text x="54.3" y="54.3" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">6</text>
+<text x="65.0" y="69.0" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">7</text>
+<text x="105.1" y="91.4" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">8</text>
+<text x="110.9" y="91.4" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">6</text>
+<text x="116.6" y="94.8" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">9</text>
+<text x="121.3" y="99.4" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">8</text>
+<text x="124.6" y="105.1" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">8</text>
+<text x="124.6" y="110.9" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">6</text>
+<text x="121.3" y="116.6" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">9</text>
+<text x="116.6" y="121.2" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">8</text>
+<text x="110.9" y="124.6" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">8</text>
+<text x="105.1" y="124.6" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">6</text>
+<text x="99.4" y="121.2" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">9</text>
+<text x="94.7" y="116.6" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">8</text>
+<text x="91.4" y="110.9" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">8</text>
+<text x="91.4" y="105.1" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">6</text>
+<text x="94.7" y="99.4" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">9</text>
+<text x="99.4" y="94.8" text-anchor="middle" dominant-baseline="central" font-family="Segoe UI, sans-serif" font-size="3.2" fill="#182226">8</text>
+</svg>
