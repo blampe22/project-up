@@ -1,4 +1,4 @@
-const artwork=new URL('./art.png',import.meta.url).href;
+const artwork=new URL('./up-perimeter-approved.png',import.meta.url).href;
 function tag(name,text='',css=''){
   const el=document.createElement(name);el.textContent=text;el.className=css;return el;
 }
