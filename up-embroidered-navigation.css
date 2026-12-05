@@ -1,0 +1,22 @@
+.embroidered-frame{position:relative}
+.embroidered-frame img{display:block;width:100%;height:auto;border-radius:0}
+.embroidered-links a{position:absolute;border-radius:4px}
+.embroidered-links a:hover,.embroidered-links a:focus-visible{outline:3px solid #123b62;outline-offset:2px;box-shadow:0 0 0 2px #fffdf6}
+.embroidered-fallback a{display:flex;align-items:center;min-height:44px}
+.embroidered-fallback ul{padding-inline-start:1.1rem}
+@media(min-width:880px){.embroidered-fallback{display:none}}
+@media(max-width:879px){.embroidered-links{display:none}}
+.embroidered-link-1{left:6.380208333333333%;top:29.39453125%;width:17.7734375%;height:4.8828125%}
+.embroidered-link-2{left:6.705729166666667%;top:35.15625%;width:16.9921875%;height:4.6875%}
+.embroidered-link-3{left:7.356770833333333%;top:40.72265625%;width:16.080729166666664%;height:4.39453125%}
+.embroidered-link-4{left:4.947916666666666%;top:45.99609375%;width:20.703125%;height:4.6875%}
+.embroidered-link-5{left:32.29166666666667%;top:29.4921875%;width:12.239583333333332%;height:4.78515625%}
+.embroidered-link-6{left:32.6171875%;top:35.15625%;width:11.653645833333332%;height:4.6875%}
+.embroidered-link-7{left:32.421875%;top:40.4296875%;width:12.044270833333332%;height:4.39453125%}
+.embroidered-link-8{left:30.143229166666668%;top:45.5078125%;width:17.838541666666664%;height:4.8828125%}
+.embroidered-link-9{left:52.799479166666664%;top:29.19921875%;width:19.140625%;height:8.984375%}
+.embroidered-link-10{left:54.4921875%;top:39.2578125%;width:16.015625%;height:4.98046875%}
+.embroidered-link-11{left:54.1015625%;top:45.703125%;width:16.666666666666664%;height:4.6875%}
+.embroidered-link-12{left:75.91145833333334%;top:31.640625%;width:19.921875%;height:5.37109375%}
+.embroidered-link-13{left:77.01822916666666%;top:40.13671875%;width:18.815104166666664%;height:10.15625%}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
